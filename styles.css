@@ -33,3 +33,5 @@ body{padding-top:104px}
 .diff-card>span{color:#37423a}
 .diff-card>a{color:#397c12}
 .diff-card:hover{background:#f4f6f2;border-color:var(--lime)}
+.diff-card h3{line-height:1.05;color:var(--forest)}
+.diff-card>p{color:#2f6b12}
