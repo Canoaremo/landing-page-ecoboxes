@@ -27,7 +27,7 @@ body{padding-top:104px}
 @media(max-width:700px){body{padding-top:72px}html{scroll-padding-top:80px}}
 .hero{height:100vh;min-height:100vh}
 @supports(height:100svh){.hero{height:100svh;min-height:100svh}}
-.hero-content{padding-block:0;position:relative;top:-10%}
+.hero-content{padding-block:0;position:relative;top:0}
 .diff-card{background:#fff;color:var(--ink);border-color:#dce4dc;backdrop-filter:none}
 .diff-card h3{color:var(--forest)}
 .diff-card>span{color:#37423a}
@@ -35,3 +35,13 @@ body{padding-top:104px}
 .diff-card:hover{background:#f4f6f2;border-color:var(--lime)}
 .diff-card h3{line-height:1.05;color:var(--forest)}
 .diff-card>p{color:#2f6b12}
+@media(max-width:1000px){.display-title{font-size:clamp(58px,7.2vw,76px)}.hero-content{top:0}}
+@media(max-width:700px){.display-title{font-size:clamp(48px,12vw,68px);line-height:.94}.hero-content{top:0;padding-block:16px}.hero-lead{font-size:15px;margin:18px 0 12px}.hero-copy{font-size:13px;line-height:1.5;margin-bottom:20px}.hero .button{min-height:52px}}
+.hero{height:auto;min-height:100vh}
+.hero-content{padding-block:clamp(32px,5vh,56px)}
+@supports(height:100svh){.hero{height:auto;min-height:100svh}}
+@media(max-width:700px){.hero-content{padding-block:28px}}
+.site-header{height:88px}
+body{padding-top:88px}
+@media(max-width:1000px){.site-header{height:76px}body{padding-top:76px}html{scroll-padding-top:84px}}
+@media(max-width:700px){.site-header{height:64px}body{padding-top:64px}html{scroll-padding-top:72px}.primary-nav{top:64px}}
